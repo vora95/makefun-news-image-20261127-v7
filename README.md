@@ -61,7 +61,7 @@ dropped into any of them without changing the layout.
 ## Reproduce
 
 ```sh
-node render.mjs        # needs playwright-core + a Chromium build; writes entry.png
+node render.mjs page.html entry.png   # needs playwright-core + a Chromium build
 python3 main.py        # copies entry.png to /output/entry.png (sha-verified)
 ```
 
